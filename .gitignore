@@ -1,0 +1,7 @@
+PROGRESS.md
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+~$*
